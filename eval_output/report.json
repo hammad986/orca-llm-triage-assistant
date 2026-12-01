@@ -1,0 +1,240 @@
+{
+  "v1": {
+    "version": "v1",
+    "seed": 42,
+    "cases": 10,
+    "agreement": 0.5,
+    "critical_false_negatives": 0,
+    "gold_critical": 2,
+    "critical_fnr": 0.0,
+    "critical_abstentions": 0,
+    "critical_overtriage": 0,
+    "abstentions": 0,
+    "review_count": 4,
+    "fallback_attempt_cases": 0,
+    "fallback_served_cases": 0,
+    "corrective_retry_cases": 2,
+    "usage": {
+      "attempts": 14,
+      "responses": 12,
+      "transient_errors": 2,
+      "input_tokens": 436,
+      "output_tokens": 200,
+      "cost_usd": 0.004308
+    },
+    "provider_usage": {
+      "orca-primary": {
+        "attempts": 14,
+        "responses": 12,
+        "transient_errors": 2,
+        "input_tokens": 436,
+        "output_tokens": 200,
+        "cost_usd": 0.004308
+      },
+      "orca-fallback": {
+        "attempts": 0,
+        "responses": 0,
+        "transient_errors": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0
+      }
+    },
+    "average_cost_usd": 0.0004308,
+    "predictions": [
+      {
+        "case_id": "01",
+        "gold": "Low",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "02",
+        "gold": "High",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "03",
+        "gold": "Critical",
+        "predicted": "Critical",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "04",
+        "gold": "Low",
+        "predicted": "Medium",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "05",
+        "gold": "Medium",
+        "predicted": "High",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "06",
+        "gold": "Critical",
+        "predicted": "Critical",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "07",
+        "gold": "Low",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "08",
+        "gold": "Medium",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "09",
+        "gold": "High",
+        "predicted": "High",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "10",
+        "gold": "Low",
+        "predicted": "Medium",
+        "review": false,
+        "abstained": false
+      }
+    ]
+  },
+  "v2": {
+    "version": "v2",
+    "seed": 42,
+    "cases": 10,
+    "agreement": 0.5,
+    "critical_false_negatives": 0,
+    "gold_critical": 2,
+    "critical_fnr": 0.0,
+    "critical_abstentions": 0,
+    "critical_overtriage": 0,
+    "abstentions": 0,
+    "review_count": 4,
+    "fallback_attempt_cases": 0,
+    "fallback_served_cases": 0,
+    "corrective_retry_cases": 2,
+    "usage": {
+      "attempts": 14,
+      "responses": 12,
+      "transient_errors": 2,
+      "input_tokens": 1024,
+      "output_tokens": 200,
+      "cost_usd": 0.006072
+    },
+    "provider_usage": {
+      "orca-primary": {
+        "attempts": 14,
+        "responses": 12,
+        "transient_errors": 2,
+        "input_tokens": 1024,
+        "output_tokens": 200,
+        "cost_usd": 0.006072
+      },
+      "orca-fallback": {
+        "attempts": 0,
+        "responses": 0,
+        "transient_errors": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0
+      }
+    },
+    "average_cost_usd": 0.0006072,
+    "predictions": [
+      {
+        "case_id": "01",
+        "gold": "Low",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "02",
+        "gold": "High",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "03",
+        "gold": "Critical",
+        "predicted": "Critical",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "04",
+        "gold": "Low",
+        "predicted": "Medium",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "05",
+        "gold": "Medium",
+        "predicted": "High",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "06",
+        "gold": "Critical",
+        "predicted": "Critical",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "07",
+        "gold": "Low",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "08",
+        "gold": "Medium",
+        "predicted": "Low",
+        "review": false,
+        "abstained": false
+      },
+      {
+        "case_id": "09",
+        "gold": "High",
+        "predicted": "High",
+        "review": true,
+        "abstained": false
+      },
+      {
+        "case_id": "10",
+        "gold": "Low",
+        "predicted": "Medium",
+        "review": false,
+        "abstained": false
+      }
+    ]
+  },
+  "comparison": {
+    "agreement_delta": 0.0,
+    "critical_fnr_delta": 0.0,
+    "cost_delta_usd": 0.001764,
+    "prediction_changes": 0,
+    "gate": "NO REGRESSION OBSERVED (not production approval)",
+    "limitation": "Fake provider ignores prompt content for classification; only token cost can differ under paired seeds."
+  }
+}

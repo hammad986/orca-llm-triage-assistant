@@ -1,0 +1,17 @@
+test_bad_schema_retry (test_orca.Tests.test_bad_schema_retry) ... ok
+test_both_exhausted (test_orca.Tests.test_both_exhausted) ... ok
+test_bounded_attempts (test_orca.Tests.test_bounded_attempts) ... ok
+test_critical_override_false_and_case_id (test_orca.Tests.test_critical_override_false_and_case_id) ... ok
+test_every_prohibited_term_and_casefold (test_orca.Tests.test_every_prohibited_term_and_casefold) ... ok
+test_fallback_and_cost (test_orca.Tests.test_fallback_and_cost) ... ok
+test_guardrail_exhaustion (test_orca.Tests.test_guardrail_exhaustion) ... ok
+test_guardrail_reject_retry_and_review (test_orca.Tests.test_guardrail_reject_retry_and_review) ... ok
+test_invalid_fields (test_orca.Tests.test_invalid_fields) ... ok
+test_malformed_corrective_retry (test_orca.Tests.test_malformed_corrective_retry) ... ok
+test_paired_eval (test_orca.Tests.test_paired_eval) ... ok
+test_provider_exact_contract (test_orca.Tests.test_provider_exact_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.735s
+
+OK
