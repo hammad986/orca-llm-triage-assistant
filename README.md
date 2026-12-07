@@ -39,3 +39,7 @@ The harness evaluates the ten unchanged Appendix A notes. Agreement is exact gol
 V1 asks directly for classification; V2 prioritizes safety evidence and uncertainty. Appendix B intentionally ignores prompt semantics in classification; paired seeds therefore show identical predictions and failure paths, not a fabricated gain. Token cost differs. The default seed does not exercise fallback; a separate disclosed seed-44 reliability scenario does. Scripted-provider tests exercise malformed output, prohibited language, critical override, fallback and total exhaustion without changing the fake provider contract. The supplemental seed was chosen to demonstrate fallback, not to estimate production frequency.
 
 Known limitations: the keyword model under-triages note 2 (gold High) and note 8 (gold Medium), and makes other tier errors. The tiny synthetic set (two Critical examples) cannot establish safety. The literal guardrail is not a comprehensive medical-language detector. Confidence is supplied by the simulator, not calibrated. No claim of production readiness is made.
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
